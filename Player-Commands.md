@@ -1,5 +1,3 @@
-# Player Commands
-
 This datapack contains a lot of complex things behind the scenes, but there is a simple way to access a lot of the features by using some simple commands.
  
 
