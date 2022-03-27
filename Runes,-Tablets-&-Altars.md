@@ -2,4 +2,4 @@
 
 ## Stargate Tablet
 
-## Alter
+## Ancient Altars
